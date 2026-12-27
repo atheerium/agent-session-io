@@ -1,0 +1,11 @@
+{
+  "id": "ses_legacy1",
+  "projectID": "proj_demo",
+  "directory": "/home/sample/opencode",
+  "title": "Legacy opencode session",
+  "version": "1.0.0",
+  "time": {
+    "created": 1796378400000,
+    "updated": 1796378460000
+  }
+}
