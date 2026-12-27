@@ -107,4 +107,26 @@ typed, small, no deps) and open issues for adapter requests. Also a one-liner de
 
 ## Status (update after each working session)
 
-- v0.1: not started
+- v0.1: done, 2026-12-27
+  - Library API: `listAgents`, `listSessions`, `readSession`, `searchSessions`,
+    `sessionStats`, default export plus per-adapter subpaths (`/claude-code`,
+    `/codex`, `/opencode`, `/gemini-cli`, `/pi`).
+  - Adapters: claude-code, codex, pi and opencode tested against synthetic
+    fixtures; opencode also reads the real SQLite store (`opencode.db`, v2.6.7)
+    read-only via `node:sqlite` on Node >= 22.5 and the legacy JSON `storage/`
+    layout. gemini-cli is implemented from public docs + fixture only, untested
+    against a real install (local `~/.gemini` only holds Antigravity CLI data).
+  - CLI: `list`, `show`, `export --format md|json|html`, `search`, `stats`, plus
+    `agents`; `--home` supported globally; `--json` on all data commands.
+  - Tests: 10 `node --test` cases using only synthetic fixtures under
+    `test/fixtures/` (all adapters, malformed file skipped with stderr warning,
+    filters, search, stats, CLI end to end). Gate green:
+    `npm run typecheck && npm test && npm run build`.
+  - Verified read-only against real dirs on this machine: list/show/search/
+    stats/export work end to end (last 30d: 131 sessions = 121 opencode SQLite,
+    9 codex, 1 pi; claude-code real sessions listed separately via `--agent`).
+  - Docs: `docs/FORMATS.md` (paths + redacted samples per harness), `README.md`
+    (CLI quick start, embedding, adapter table, how to add an adapter).
+  - Open / next: test gemini-cli against a real Gemini CLI install; OpenCode
+    SQLite needs Node >= 22.5 (Node 20 skips it with a warning, legacy JSON
+    still works); nothing pushed or published per rules.
