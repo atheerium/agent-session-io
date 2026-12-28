@@ -411,7 +411,7 @@ async function main(): Promise<void> {
     return
   }
   if (flagBool(args.flags, 'version')) {
-    process.stdout.write('0.1.0\n')
+    process.stdout.write('0.1.2\n')
     return
   }
   switch (args.command) {

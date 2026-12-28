@@ -1,5 +1,7 @@
 # agent-session-io
 
+Part of the [Atheerium](https://atheerium.com) toolkit.
+
 Read the session files of every coding agent from one small, typed, dependency-free
 library and CLI.
 
