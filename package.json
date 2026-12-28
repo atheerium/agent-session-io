@@ -1,6 +1,6 @@
 {
   "name": "agent-session-io",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read, search and export session files from Claude Code, Codex, OpenCode, Gemini CLI and pi",
   "license": "MIT",
   "type": "module",
@@ -52,5 +52,13 @@
     "@types/node": "^22.0.0",
     "tsup": "^8.0.0",
     "typescript": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atheerium/agent-session-io.git"
+  },
+  "homepage": "https://github.com/atheerium/agent-session-io#readme",
+  "bugs": {
+    "url": "https://github.com/atheerium/agent-session-io/issues"
   }
 }
